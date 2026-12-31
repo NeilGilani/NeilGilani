@@ -20,7 +20,7 @@ The boxes in the video above are our model's real output, on licensed stock foot
 
 ### [sik.run](https://sik.run)
 
-A free ski and snowboard game that runs in your browser. Nineteen mountains, backflips, grabs and slalom races, with nothing to download and no sign-up. That jump is the game's own renderer. Built with [mboldakov-pixel](https://github.com/mboldakov-pixel) in Three.js.
+A free ski and snowboard game that runs in your browser, with 16,000 users. Nineteen mountains, backflips, grabs and slalom races, with nothing to download and no sign-up. That jump is the game's own renderer. Built with [mboldakov-pixel](https://github.com/mboldakov-pixel) in Three.js.
 
 <br>
 
@@ -44,7 +44,7 @@ An MCP server and plugin that lets Claude Code learn from its own mistakes. When
 
 ### YN Finance
 
-A model that ranks more than 330 US stocks every market morning and publishes 15 to buy and 15 to avoid. Five trading days later, real prices grade every call in public, misses included. The ribbon is SPY's last 126 closes. Co-founded with Yannai Richter. The site is offline at the moment.
+A model that ranks more than 330 US stocks every market morning and publishes 15 to buy and 15 to avoid. Five trading days later, real prices grade every call in public, misses included. It has thousands of users. The ribbon is SPY's last 126 closes. Co-founded with Yannai Richter. The site is offline at the moment.
 
 My own market research is open source: [Martingale](https://github.com/NeilGilani/quant-research) tests whether trading claims hold up, and [exchange-simulator](https://github.com/NeilGilani/exchange-simulator) lets a market crash on its own.
 
