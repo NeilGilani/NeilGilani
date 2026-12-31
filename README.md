@@ -1,62 +1,55 @@
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg">
+  <img src="assets/hero.webp" width="100%" alt="Neil Gilani, set across footage of cattle grazing. The Vitals model draws a box around each animal it finds.">
+</picture></p>
+
+I'm a student in San Jose. I build AI, computer vision and 3D software, and I write software for FRC Team 254.
+
+### [Vitals](https://vitalcam.pages.dev)
+
+A solar camera on a pen post, built to detect illness in cattle. It learns how long each animal normally eats and lies down, then tells the rancher which one to check. Our first camera ran on a working cattle ranch this fall, and we published [a paper](https://doi.org/10.5281/zenodo.25219703) on where early alerts work and where they break. I build it with Yannai Richter.
+
+The boxes in the video above are our model's real output, on licensed stock footage.
+
+<br>
+
+<a href="https://sik.run"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sikrun-still.jpg">
+  <img src="assets/sikrun.webp" width="100%" alt="A skier spinning through a double cork above snowy mountains at sunset, rendered by SIKRUN.">
+</picture></a>
+
+### [sik.run](https://sik.run)
+
+A free ski and snowboard game that runs in your browser. Nineteen mountains, backflips, grabs and slalom races, with nothing to download and no sign-up. That jump is the game's own renderer. Built with [mboldakov-pixel](https://github.com/mboldakov-pixel) in Three.js.
+
+<br>
+
+<a href="https://github.com/NeilGilani/hebb-claude-plugin"><img src="assets/hebb.webp" width="100%" alt="The Hebb logo, a multiplication sign, and the Anthropic logo."></a>
+
+### [Hebb × Anthropic](https://github.com/NeilGilani/hebb-claude-plugin)
+
+An MCP server and plugin that lets Claude Code learn from its own mistakes. When a command fails and Claude finds the fix, Hebb keeps the lesson and stops the bad command before it runs again. In an early pilot, 112 sessions on simulated machines, Claude hit 81% fewer failed commands. Hebb is an independent project, built for Anthropic's Claude Code.
+
+```
+/plugin marketplace add NeilGilani/hebb-claude-plugin
+/plugin install hebb@hebb
+```
+
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Neil Gilani. Most of what I build starts as a claim I didn't believe." src="assets/banner-dark.svg" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/yn-still.jpg">
+  <img src="assets/yn.webp" width="100%" alt="An iridescent ribbon that follows the daily closing prices of SPY.">
 </picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### YN Finance
 
-<a href="https://github.com/NeilGilani/hebb-claude-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeilGilani/hebb-claude-plugin/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/NeilGilani/hebb-claude-plugin/assets/banner-light.png" width="100%" alt="Hebb: Claude Code that learns from its own mistakes"></picture></a>
+A model that ranks more than 330 US stocks every market morning and publishes 15 to buy and 15 to avoid. Five trading days later, real prices grade every call in public, misses included. The ribbon is SPY's last 126 closes. Co-founded with Yannai Richter. The site is offline at the moment.
 
-### [HEBB](https://github.com/NeilGilani/hebb-claude-plugin)
-**AI is trained. HEBB makes it learn.**<br>
-Coding agents repeat the same mistakes every session. HEBB turns a failed command plus its fix into a lesson, then blocks the bad command next time.<br>
-<sub>`Claude Code plugin` · `MCP` · pilot: 81% fewer failed commands</sub>
+My own market research is open source: [Martingale](https://github.com/NeilGilani/quant-research) tests whether trading claims hold up, and [exchange-simulator](https://github.com/NeilGilani/exchange-simulator) lets a market crash on its own.
 
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/NeilGilani/quant-research/tree/main/006-do-stop-losses-work"><img src="assets/research-006-search.png" width="100%" alt="Note 006: the best stop-loss rule on real data sits inside the null distribution from shuffled data"></a>
-
-### [Martingale](https://github.com/NeilGilani/quant-research)
-**Trading claims, tested against a null.**<br>
-Do stop-losses help? The best of 30 rules beats buy-and-hold by +0.094 Sharpe. Shuffled, trendless data beats it by +0.095.<br>
-<sub>`6 research notes` · `reproducible` · `null results published`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Vitals
-**Livestock health from ordinary cameras.**<br>
-YOLO11 segmentation, tracking and per-animal baselines flag animals that drift from their own normal. 85.5% pig detection recall vs 18% stock.<br>
-<sub>`computer vision` · `private` · `research prototype`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/NeilGilani/exchange-simulator"><img src="https://raw.githubusercontent.com/NeilGilani/exchange-simulator/main/docs/credit-crisis.png" width="100%" alt="exchange-simulator: an 18% shock hits leveraged funds; haircuts rise, depth collapses, two funds fail"></a>
-
-### [The quant stack](https://github.com/NeilGilani/quantsim)
-**Built the engines before trusting a result.**<br>
-[Order book](https://github.com/NeilGilani/quantsim) · [agent-based market](https://github.com/NeilGilani/exchange-simulator) · [option pricing](https://github.com/NeilGilani/optionslab) · [strategy language](https://github.com/NeilGilani/quantlang) · [in-browser backtester](https://github.com/NeilGilani/stratlab)<br>
-<sub>`Python` · `NumPy` · `170+ tests`</sub>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>How it works</b></summary>
 <br>
-<img src="assets/hebb-loop-dark.svg" width="100%" alt="HEBB architecture">
-<img src="assets/markets-stack-dark.svg" width="100%" alt="Markets stack">
-<img src="assets/vitals-pipeline-dark.svg" width="100%" alt="Vitals pipeline">
-</details>
 
-**Also:** [Medeal](https://github.com/NeilGilani/Strata) (Medicare appeals, every sentence cited, 729 tests) · [Jobwalk](https://github.com/NeilGilani/100M) (photo-to-quote for contractors) · [assay](https://github.com/NeilGilani/assay) (LLM evals) · FRC Team 254 software
+### Also
 
-<sub>Freshman at Bellarmine · built with AI agents, decided by me · [dlake003@gmail.com](mailto:dlake003@gmail.com)</sub>
+[AGENCY](https://github.com/NeilGilani/game), a computer you control with your eyes and a webcam, won #1 Emerging Builders at the UCSC AI Hackathon. Everything else is at [neil-gilani.pages.dev](https://neil-gilani.pages.dev), and I'm on [LinkedIn](https://www.linkedin.com/in/neil-gilani-8863b7412/).
