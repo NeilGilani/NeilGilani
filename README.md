@@ -13,10 +13,10 @@ The boxes in the video above are our model's real output, on licensed stock foot
 
 <br>
 
-<a href="https://sik.run"><picture>
+<p><a href="https://sik.run"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NeilGilani/NeilGilani/main/assets/sikrun-still.jpg">
   <img src="assets/sikrun.webp" width="100%" alt="A skier spinning through a double cork above snowy mountains at sunset, rendered by SIKRUN.">
-</picture></a>
+</picture></a></p>
 
 ### [sik.run](https://sik.run)
 
